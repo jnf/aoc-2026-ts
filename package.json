@@ -1,0 +1,35 @@
+{
+  "name": "aoc-2026-ts",
+  "description": "aoc 2026 typescript",
+  "scripts": {
+    "new": "node src/new.ts",
+    "fake": "node src/run.ts fake",
+    "real": "node src/run.ts real",
+    "test": "node --test \"src/**/*.test.ts\"",
+    "typecheck": "tsc",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "check": "pnpm typecheck && pnpm lint && pnpm test"
+  },
+  "author": "jey <code@jnf.dev>",
+  "license": "",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.25.1",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.25.1",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "eslint": "10.15.0",
+    "neostandard": "0.14.1",
+    "typescript": "6.0.3"
+  },
+  "private": true,
+  "engines": {
+    "node": "26.13.1"
+  }
+}
